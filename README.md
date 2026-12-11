@@ -14,13 +14,17 @@ The System.Management framework has some limitations:
 
 ## Installation
 
-This project is being distributed as a NuGet package, so open your Package Manager Console window and execute the following command:
+From your application project's directory, install [WmiLight](https://www.nuget.org/packages/WmiLight/) with the .NET CLI:
 
-<a href="https://www.nuget.org/packages/WmiLight/" target="_blank">
-<img title="NuGet" src="https://github.com/MartinKuschnik/WmiLight/blob/master/doc/pics/install_nuget_package.JPG" alt="NuGet"/>
-</a>
+```sh
+dotnet add package WmiLight
+```
 
+Or use Visual Studio's Package Manager Console:
 
+```powershell
+Install-Package WmiLight
+```
 
 ## How to use?
 
